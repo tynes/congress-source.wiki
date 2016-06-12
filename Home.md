@@ -6,3 +6,4 @@ Some articles that helped development along the way:
 - [Testing React Components with Enzyme and Mocha](https://semaphoreci.com/community/tutorials/testing-react-components-with-enzyme-and-mocha)
 - [Chai-Enzyme](https://github.com/producthunt/chai-enzyme)
 - [json-server](https://github.com/typicode/json-server)
+- [Media Queries for Standard Devices](https://css-tricks.com/snippets/css/media-queries-for-standard-devices/)
